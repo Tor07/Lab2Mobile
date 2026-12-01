@@ -1,0 +1,24 @@
+<resources>
+
+    <!-- Отступы -->
+    <dimen name="screen_padding">32dp</dimen>
+    <dimen name="card_padding">24dp</dimen>
+    <dimen name="spacing_small">12dp</dimen>
+    <dimen name="spacing_medium">24dp</dimen>
+    <dimen name="spacing_large">32dp</dimen>
+
+    <!-- Размеры текста -->
+    <dimen name="gallery_title_size">32sp</dimen>
+    <dimen name="artwork_title_size">28sp</dimen>
+    <dimen name="author_text_size">20sp</dimen>
+    <dimen name="counter_text_size">18sp</dimen>
+    <dimen name="button_text_size">18sp</dimen>
+
+    <!-- Размеры элементов -->
+    <dimen name="card_corner_radius">24dp</dimen>
+    <dimen name="card_elevation">6dp</dimen>
+    <dimen name="image_corner_radius">12dp</dimen>
+    <dimen name="button_height">64dp</dimen>
+    <dimen name="button_corner_radius">16dp</dimen>
+
+</resources>
