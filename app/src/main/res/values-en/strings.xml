@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="gallery_title">Art Gallery</string>
+
+    <!-- Navigation buttons -->
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <!-- Artwork information -->
+    <string name="artwork_description">Painting: %1$s</string>
+    <string name="artwork_counter">%1$d / %2$d</string>
+    <string name="author_and_year">%1$s (%2$d)</string>
+
+    <!-- Artwork titles -->
+    <string name="mona_lisa_title">Mona Lisa</string>
+    <string name="starry_night_title">The Starry Night</string>
+    <string name="the_scream_title">The Scream</string>
+    <string name="the_ninth_wave_title">The Ninth Wave</string>
+    <string name="impression_sunrise_title">Impression, Sunrise</string>
+
+    <!-- Artists -->
+    <string name="leonardo_da_vinci">Leonardo da Vinci</string>
+    <string name="vincent_van_gogh">Vincent van Gogh</string>
+    <string name="edvard_munch">Edvard Munch</string>
+    <string name="ivan_aivazovsky">Ivan Aivazovsky</string>
+    <string name="claude_monet">Claude Monet</string>
+</resources>

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="gallery_title">Галерея искусства</string>
+
+    <!-- Кнопки навигации -->
+    <string name="previous">Назад</string>
+    <string name="next">Вперёд</string>
+
+    <!-- Информация о произведении -->
+    <string name="artwork_description">Картина «%1$s»</string>
+    <string name="artwork_counter">%1$d / %2$d</string>
+    <string name="author_and_year">%1$s (%2$d)</string>
+
+    <!-- Названия произведений -->
+    <string name="mona_lisa_title">Мона Лиза</string>
+    <string name="starry_night_title">Звёздная ночь</string>
+    <string name="the_scream_title">Крик</string>
+    <string name="the_ninth_wave_title">Девятый вал</string>
+    <string name="impression_sunrise_title">Впечатление. Восход солнца</string>
+
+    <!-- Авторы произведений -->
+    <string name="leonardo_da_vinci">Леонардо да Винчи</string>
+    <string name="vincent_van_gogh">Винсент ван Гог</string>
+    <string name="edvard_munch">Эдвард Мунк</string>
+    <string name="ivan_aivazovsky">Иван Айвазовский</string>
+    <string name="claude_monet">Клод Моне</string>
+</resources>

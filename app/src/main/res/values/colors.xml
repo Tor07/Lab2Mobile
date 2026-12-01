@@ -1,5 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Основные цвета приложения -->
+    <color name="background">#F0F4F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="primary">#2455A4</color>
+    <color name="primary_dark">#183D7A</color>
+
+    <!-- Цвета текста -->
+    <color name="text_primary">#14243C</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- Дополнительные цвета -->
+    <color name="divider">#E2E8F0</color>
+    <color name="button_disabled">#CBD5E1</color>
+    <color name="image_background">#E8EDF3</color>
 </resources>
